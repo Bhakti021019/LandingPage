@@ -32,7 +32,7 @@ Follow these instructions to get the project up and running on your local machin
 
 1.  **Clone the Repository:**
     ```bash
-    git clone [YOUR_REPOSITORY_LINK]
+    git clone https://github.com/Bhakti021019/LandingPage
     cd vyomgarud-landing
     ```
 
