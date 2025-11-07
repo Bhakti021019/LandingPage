@@ -1,0 +1,17 @@
+/* globals.css */
+@import "tailwindcss";
+
+/* your custom styles after tailwind */
+:root { --accent: #ff7b00; }
+body {
+  background: linear-gradient(0deg, #000000, #3432c7);
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+/* any @layer or component styles below */
